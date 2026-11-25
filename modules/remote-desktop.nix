@@ -10,4 +10,8 @@
     openFirewall = true;
     defaultWindowManager = "cinnamon-session";
   };
+  services.pipewire = {
+    enable = true;
+    pulse.enable = true;
+  };
 }

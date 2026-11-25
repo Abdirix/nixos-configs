@@ -11,7 +11,6 @@
     variant = "";
   };
 
-  services.pulseaudio.enable = false;
   security.rtkit.enable = true;
 
   services.pipewire = {
@@ -27,6 +26,8 @@
     google-chrome
     discord
     alsa-utils
+    codex
+    pulseaudio
   ];
 
   users.users.abdi.extraGroups = [

@@ -11,6 +11,7 @@
     # Build Server Capabilities
     # -------------------------------------------------------------------------
     ../../modules/build-tools.nix
+    ../../modules/fpga-tools.nix
 
     #
 
