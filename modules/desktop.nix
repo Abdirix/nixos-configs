@@ -27,6 +27,7 @@
     discord
     alsa-utils
     codex
+    vscode
     pulseaudio
   ];
 
