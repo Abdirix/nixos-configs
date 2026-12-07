@@ -12,6 +12,7 @@
     # -------------------------------------------------------------------------
     ../../modules/build-tools.nix
     ../../modules/fpga-tools.nix
+    ../../modules/development-host.nix
 
     #
 
@@ -63,4 +64,3 @@
 
   system.stateVersion = "26.05";
 }
-
